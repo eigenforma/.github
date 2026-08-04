@@ -27,4 +27,4 @@ transformed away.
 
 Founded by **Scott E. Frias** — Creator/Founder, Eigenforma; Co-Founder, Freemind Labs.
 
-<sub>[eigenforma.com](https://eigenforma.com) · scott.ernest.frias@gmail.com</sub>
+<sub>[eigenforma.com](https://eigenforma.com) · scott.ernest.frias@gmail.com · scott@eigenforma.com</sub>
