@@ -2,7 +2,7 @@
 
 *The forms that survive transformation.*
 
-An **eigenform** is what a transformation cannot change — the shape that comes back as
+An **eigenform** is what a transformation cannot change and is the shape that comes back as
 itself. We take the name as a research posture: beneath every learned representation
 there are invariants doing the real work, and much of what goes wrong in AI systems
 today is someone mistaking the coordinates for the form.
